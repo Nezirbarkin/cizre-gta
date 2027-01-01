@@ -1,0 +1,25 @@
+{
+ "name": "Taş ve Toz",
+ "short_name": "Taş ve Toz",
+ "lang": "tr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "landscape",
+ "background_color": "#1b1917",
+ "theme_color": "#1c1712",
+ "icons": [
+  {
+   "src": "./simge-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "./simge-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
