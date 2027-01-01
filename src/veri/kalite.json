@@ -1,0 +1,5 @@
+{
+  "dusuk": {"pikselOrani": 0.8, "golgeBoyu": 1024, "golgeMesafesi": 22, "sonIslem": false, "anizotropi": 2, "gorusUzakligi": 700, "yaprakOrani": 0.7, "guvercin": 8, "piknikci": 8, "yagis": 0.5, "arac": 5, "yaya": 8, "yuzeyAyrintisi": false, "golgeAraligi": 2, "yakin": 11, "orta": 60, "uzak": 230},
+  "orta": {"pikselOrani": 1.0, "golgeBoyu": 2048, "golgeMesafesi": 38, "sonIslem": false, "anizotropi": 4, "gorusUzakligi": 1100, "yaprakOrani": 1, "guvercin": 14, "piknikci": 15, "yagis": 0.8, "arac": 8, "yaya": 16, "yuzeyAyrintisi": true, "golgeAraligi": 2, "yakin": 22, "orta": 85, "uzak": 400},
+  "yuksek": {"pikselOrani": 1.5, "golgeBoyu": 4096, "golgeMesafesi": 60, "sonIslem": true, "anizotropi": 8, "gorusUzakligi": 1600, "yaprakOrani": 1, "guvercin": 24, "piknikci": 15, "yagis": 1, "arac": 12, "yaya": 28, "yuzeyAyrintisi": true, "golgeAraligi": 1, "yakin": 45, "orta": 140, "uzak": 650}
+}

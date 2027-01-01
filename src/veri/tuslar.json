@@ -1,0 +1,22 @@
+[
+  {"ad": "ileri", "kod": "KeyW", "yer": "her", "metin": "tus.ileri"},
+  {"ad": "geri", "kod": "KeyS", "yer": "her", "metin": "tus.geriGit"},
+  {"ad": "sol", "kod": "KeyA", "yer": "her", "metin": "tus.sol"},
+  {"ad": "sag", "kod": "KeyD", "yer": "her", "metin": "tus.sag"},
+  {"ad": "etkilesim", "kod": "KeyE", "yer": "her", "metin": "tus.etkilesim"},
+  {"ad": "bin", "kod": "KeyF", "yer": "her", "metin": "tus.bin"},
+  {"ad": "kos", "kod": "ShiftLeft", "yer": "yaya", "metin": "tus.kos"},
+  {"ad": "zipla", "kod": "Space", "yer": "yaya", "metin": "tus.zipla"},
+  {"ad": "egil", "kod": "KeyX", "yer": "yaya", "metin": "tus.egil"},
+  {"ad": "it", "kod": "KeyV", "yer": "yaya", "metin": "tus.it"},
+  {"ad": "silah", "kod": "KeyQ", "yer": "yaya", "metin": "tus.silah"},
+  {"ad": "doldur", "kod": "KeyR", "yer": "yaya", "metin": "tus.doldur"},
+  {"ad": "elFreni", "kod": "Space", "yer": "arac", "metin": "tus.elFreni"},
+  {"ad": "korna", "kod": "KeyH", "yer": "arac", "metin": "tus.korna"},
+  {"ad": "radyo", "kod": "KeyT", "yer": "arac", "metin": "tus.radyo"},
+  {"ad": "far", "kod": "KeyL", "yer": "arac", "metin": "tus.far"},
+  {"ad": "duzelt", "kod": "KeyR", "yer": "arac", "metin": "tus.duzelt"},
+  {"ad": "kamera", "kod": "KeyC", "yer": "her", "metin": "tus.kamera"},
+  {"ad": "harita", "kod": "KeyM", "yer": "her", "metin": "tus.harita"},
+  {"ad": "gunluk", "kod": "KeyJ", "yer": "her", "metin": "tus.gunluk"}
+]

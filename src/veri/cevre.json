@@ -1,0 +1,45 @@
+{
+  "gunDakika": 24,
+  "baslangicSaat": 10,
+  "enlem": 37.3,
+  "egim": 12,
+  "ogle": 12.3,
+  "anlar": [
+    {"saat": 0, "ust": "0a1430", "ufuk": "1f2c4a", "parilti": "000000", "isik": "a9c2ee", "guc": 0.55, "yUst": "5f7dbc", "yAlt": "2b3550", "yGuc": 0.56, "ortam": [0.07, 0.098, 0.17], "pozlama": 1.0, "yildiz": 1, "pencere": 0.12},
+    {"saat": 4.7, "ust": "0c1734", "ufuk": "2a3654", "parilti": "000000", "isik": "a9c2ee", "guc": 0.52, "yUst": "5f7dbc", "yAlt": "2b3550", "yGuc": 0.56, "ortam": [0.07, 0.098, 0.17], "pozlama": 1.0, "yildiz": 1, "pencere": 0.06},
+    {"saat": 5.4, "ust": "2c4170", "ufuk": "b78f88", "parilti": "7a3f2c", "isik": "a9c2ee", "guc": 0.3, "yUst": "93a4cc", "yAlt": "6b5a58", "yGuc": 0.72, "ortam": [0.24, 0.25, 0.32], "pozlama": 0.96, "yildiz": 0.35, "pencere": 0.16},
+    {"saat": 6.3, "ust": "5b82b8", "ufuk": "f0c19c", "parilti": "ff9a54", "isik": "ffb27a", "guc": 2.0, "yUst": "e6d9d0", "yAlt": "b08f70", "yGuc": 0.8, "ortam": [0.6, 0.56, 0.55], "pozlama": 0.9, "yildiz": 0, "pencere": 0.2},
+    {"saat": 7.6, "ust": "4f86c4", "ufuk": "e6cfb0", "parilti": "ffc48a", "isik": "ffcf98", "guc": 3.5, "yUst": "f0e8de", "yAlt": "c4a27a", "yGuc": 0.84, "ortam": [0.88, 0.85, 0.82], "pozlama": 0.87, "yildiz": 0, "pencere": 0},
+    {"saat": 10, "ust": "4c86c6", "ufuk": "d9cdb8", "parilti": "ffe2b8", "isik": "ffdfb0", "guc": 4.2, "yUst": "f4efe6", "yAlt": "c9a878", "yGuc": 0.85, "ortam": [1, 1, 1], "pozlama": 0.86, "yildiz": 0, "pencere": 0},
+    {"saat": 13, "ust": "4682c6", "ufuk": "d6cdbc", "parilti": "fff0d4", "isik": "ffecc8", "guc": 4.5, "yUst": "f4f1ea", "yAlt": "cdae80", "yGuc": 0.86, "ortam": [1, 1, 1], "pozlama": 0.84, "yildiz": 0, "pencere": 0},
+    {"saat": 16, "ust": "4f88c4", "ufuk": "dfcaa8", "parilti": "ffd99a", "isik": "ffd49a", "guc": 4.1, "yUst": "f4ebdc", "yAlt": "c9a270", "yGuc": 0.85, "ortam": [0.98, 0.94, 0.88], "pozlama": 0.87, "yildiz": 0, "pencere": 0},
+    {"saat": 17.6, "ust": "5480b4", "ufuk": "efbb80", "parilti": "ffb060", "isik": "ffb468", "guc": 3.3, "yUst": "f0dcc6", "yAlt": "b98a5c", "yGuc": 0.82, "ortam": [0.82, 0.72, 0.62], "pozlama": 0.9, "yildiz": 0, "pencere": 0.12},
+    {"saat": 18.5, "ust": "43619a", "ufuk": "ee9558", "parilti": "ff7a30", "isik": "ff8f48", "guc": 2.1, "yUst": "d3b4b0", "yAlt": "8c6650", "yGuc": 0.76, "ortam": [0.5, 0.42, 0.42], "pozlama": 0.94, "yildiz": 0, "pencere": 0.4},
+    {"saat": 19.2, "ust": "22336a", "ufuk": "9a5f66", "parilti": "8a3a22", "isik": "ff8f48", "guc": 0.2, "yUst": "8e94c0", "yAlt": "54475a", "yGuc": 0.7, "ortam": [0.2, 0.2, 0.28], "pozlama": 0.98, "yildiz": 0.4, "pencere": 0.62},
+    {"saat": 20.2, "ust": "0f1b40", "ufuk": "2c3558", "parilti": "000000", "isik": "a9c2ee", "guc": 0.36, "yUst": "5f7dbc", "yAlt": "2b3550", "yGuc": 0.56, "ortam": [0.075, 0.102, 0.175], "pozlama": 1.0, "yildiz": 1, "pencere": 0.66},
+    {"saat": 22, "ust": "0a1430", "ufuk": "222f4e", "parilti": "000000", "isik": "a9c2ee", "guc": 0.55, "yUst": "5f7dbc", "yAlt": "2b3550", "yGuc": 0.56, "ortam": [0.07, 0.098, 0.17], "pozlama": 1.0, "yildiz": 1, "pencere": 0.45}
+  ],
+  "hava": {
+    "acik": {"bulut": 0.32, "yagmur": 0, "toz": 0, "sis": 1, "guc": 1, "gri": 0, "ortam": 1},
+    "bulutlu": {"bulut": 0.86, "yagmur": 0, "toz": 0, "sis": 1.35, "guc": 0.34, "gri": 0.7, "ortam": 0.92},
+    "yagmurlu": {"bulut": 1, "yagmur": 1, "toz": 0, "sis": 2.6, "guc": 0.12, "gri": 0.9, "ortam": 0.72},
+    "tozlu": {"bulut": 0.3, "yagmur": 0, "toz": 1, "sis": 5.4, "guc": 0.42, "gri": 0, "ortam": 0.8}
+  },
+  "havaOlasilik": {"acik": 0.48, "bulutlu": 0.24, "yagmurlu": 0.14, "tozlu": 0.14},
+  "havaSuresi": [150, 330],
+  "havaGecisi": 22,
+  "islanma": 18,
+  "kuruma": 75,
+  "sis": 0.0021,
+  "lambalar": {
+    "lamba": {"renk": "ffd49a", "yaricap": 11.5, "guc": 1, "hale": 1.5},
+    "bulvarLamba": {"renk": "ffdca8", "yaricap": 13.5, "guc": 1, "hale": 1.7},
+    "direk": {"renk": "ffbe72", "yaricap": 10, "guc": 0.8, "hale": 1.3},
+    "parkLamba": {"renk": "ffe0ac", "yaricap": 8.5, "guc": 0.75, "hale": 1.1},
+    "susluLamba": {"renk": "ffd9a0", "yaricap": 7.5, "guc": 0.5, "hale": 0.9},
+    "kaleLamba": {"renk": "ffcb88", "yaricap": 8, "guc": 0.75, "hale": 1},
+    "projektor": {"renk": "eef3ff", "yaricap": 15, "guc": 1.1, "hale": 2},
+    "dukkan": {"renk": "ffe2b4", "yaricap": 5, "guc": 0.7, "hale": 0},
+    "ampul": {"renk": "ffeab8", "yaricap": 3.6, "guc": 0.22, "hale": 0.55}
+  }
+}

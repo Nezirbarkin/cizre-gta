@@ -1,0 +1,14 @@
+{
+  "gorus": 58,
+  "kosmaGorusu": 64,
+  "omuz": 0.42,
+  "goz": 1.52,
+  "egikGoz": 1.0,
+  "mesafeler": [2.1, 3.3, 5.2],
+  "carpismaYaricapi": 0.18,
+  "enAsagi": -1.15,
+  "enYukari": 1.2,
+  "gecisSuresi": 0.75,
+  "nisan": { "mesafe": 1.55, "omuz": 0.5 },
+  "arac": { "mesafeler": [4.2, 5.8, 8.2], "yukseklik": 1.25, "dikey": -0.2, "hizliGorus": 74, "serbestSure": 1.6, "kaputGorusu": 66 }
+}

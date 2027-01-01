@@ -1,0 +1,21 @@
+{
+  "boy": 1.78,
+  "egikBoy": 1.2,
+  "yaricap": 0.3,
+  "yurumeHizi": 1.7,
+  "kosmaHizi": 5.0,
+  "egikHiz": 1.15,
+  "nisanHizi": 2.2,
+  "nisanKosma": 3.5,
+  "yerIvmesi": 12,
+  "havaIvmesi": 3,
+  "yercekimi": 19,
+  "ziplamaHizi": 5.6,
+  "ziplamaAffi": 0.12,
+  "basamak": 0.36,
+  "egimSiniri": 50,
+  "tirmanma": { "enAz": 0.5, "enCok": 2.2, "mesafe": 0.75, "tabanSure": 0.4, "metreBasina": 0.38 },
+  "yuzme": { "hiz": 1.25, "hizli": 2.2, "ivme": 2.6, "batik": 1.4, "basla": 1.2, "gider": 5 },
+  "can": { "enCok": 100, "guvenliDususHizi": 11.5, "hasarCarpani": 9, "bekleme": 6, "dolma": 4 },
+  "enerji": { "enCok": 100, "kosmaGideri": 9, "dolma": 16, "yenidenKosma": 20, "ziplamaGideri": 6 }
+}

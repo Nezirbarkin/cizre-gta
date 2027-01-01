@@ -1,0 +1,150 @@
+{
+  "kopanKayis": {
+    "ad": "gorev.kayis.ad", "ozet": "gorev.kayis.ozet", "bolum": 1, "veren": "halil", "odul": 2500,
+    "giris": [["halil", "gorev.kayis.halil1"], ["halil", "gorev.kayis.halil2"], ["halil", "gorev.kayis.halil3"]],
+    "adimlar": [
+      { "tur": "arac", "hedef": "gorev.kayis.adim1" },
+      { "tur": "konus", "kisi": "zelal", "hedef": "gorev.kayis.adim2", "konusma": [["zelal", "gorev.kayis.zelal1"], ["zelal", "gorev.kayis.zelal2"]] },
+      { "tur": "konus", "kisi": "seydo", "hedef": "gorev.kayis.adim3", "sure": 140, "konusma": [["seydo", "gorev.kayis.seydo1"], ["seydo", "gorev.kayis.seydo2"]] }
+    ]
+  },
+  "dedeninDefteri": {
+    "ad": "gorev.defter.ad", "ozet": "gorev.defter.ozet", "bolum": 1, "veren": "halil", "odul": 2000,
+    "giris": [["halil", "gorev.defter.halil1"], ["halil", "gorev.defter.halil2"]],
+    "adimlar": [
+      { "tur": "konus", "kisi": "berivan", "hedef": "gorev.defter.adim1", "konusma": [["berivan", "gorev.defter.berivan1"], ["berivan", "gorev.defter.berivan2"]] },
+      { "tur": "topla", "hedef": "gorev.defter.adim2", "sure": 120, "nesne": "kagit", "noktalar": [[-108, -22], [-104, 4], [-116, 6], [-121.9, -20.9], [-97.5, -28]] },
+      { "tur": "konus", "kisi": "halil", "hedef": "gorev.defter.adim3", "konusma": [["halil", "gorev.defter.halil3"], ["halil", "gorev.defter.halil4"], ["halil", "gorev.defter.halil5"]] }
+    ]
+  },
+  "yoldaKalan": {
+    "ad": "gorev.cekici.ad", "ozet": "gorev.cekici.ozet", "bolum": 1, "veren": "halil", "odul": 3500,
+    "giris": [["halil", "gorev.cekici.halil1"], ["halil", "gorev.cekici.halil2"]],
+    "adimlar": [
+      { "tur": "arac", "hedef": "gorev.cekici.adim1", "odunc": { "tur": "pikap", "renk": "#d8cfbb", "yer": [-1, -34] } },
+      { "tur": "konus", "kisi": "musa", "hedef": "gorev.cekici.adim2", "konusma": [["musa", "gorev.cekici.musa1"], ["musa", "gorev.cekici.musa2"]] },
+      { "tur": "cek", "hedef": "gorev.cekici.adim3", "hedef2": "gorev.cekici.adim4", "sure": 330, "yuk": 70, "cekilen": { "tur": "dolmus", "renk": "#e7e2d4", "yer": [-267, -52] }, "yer": [-6.6, -28], "r": 9 },
+      { "tur": "konus", "kisi": "halil", "hedef": "gorev.cekici.adim5", "konusma": [["halil", "gorev.cekici.halil3"], ["halil", "gorev.cekici.halil4"]] }
+    ]
+  },
+  "parcaPazarligi": {
+    "ad": "gorev.parca.ad", "ozet": "gorev.parca.ozet", "bolum": 2, "veren": "musa", "odul": 4000,
+    "giris": [["musa", "gorev.parca.musa1"], ["musa", "gorev.parca.musa2"]],
+    "adimlar": [
+      { "tur": "konus", "kisi": "nazif", "hedef": "gorev.parca.adim1", "konusma": [["nazif", "gorev.parca.nazif1"], ["nazif", "gorev.parca.nazif2"]] },
+      { "tur": "yaris", "hedef": "gorev.parca.adim2", "yaris": "carsiTuru", "sira": 3 },
+      { "tur": "konus", "kisi": "nazif", "hedef": "gorev.parca.adim3", "konusma": [["nazif", "gorev.parca.nazif3"], ["nazif", "gorev.parca.nazif4"]] },
+      { "tur": "konus", "kisi": "halil", "hedef": "gorev.parca.adim4", "sure": 260, "konusma": [["halil", "gorev.parca.halil1"], ["halil", "gorev.parca.halil2"]] }
+    ]
+  },
+  "camGibi": {
+    "ad": "gorev.cam.ad", "ozet": "gorev.cam.ozet", "bolum": 2, "veren": "zelal", "odul": 4500,
+    "giris": [["zelal", "gorev.cam.zelal1"], ["zelal", "gorev.cam.zelal2"]],
+    "adimlar": [
+      { "tur": "arac", "hedef": "gorev.cam.adim1", "odunc": { "tur": "pikap", "renk": "#5d7f8c", "yer": [30, -206] }, "kasa": "cam" },
+      { "tur": "git", "hedef": "gorev.cam.adim2", "yer": [-384.6, -131.4], "r": 13, "nasil": "arac", "sure": 230, "yuk": 34, "kasa": "cam" },
+      { "tur": "konus", "kisi": "hacer", "hedef": "gorev.cam.adim3", "konusma": [["hacer", "gorev.cam.hacer1"], ["hacer", "gorev.cam.hacer2"]] },
+      { "tur": "git", "hedef": "gorev.cam.adim4", "yer": [-6.6, -28], "r": 9, "nasil": "arac", "sure": 200, "yuk": 34, "kasa": "ayna" },
+      { "tur": "konus", "kisi": "halil", "hedef": "gorev.cam.adim5", "konusma": [["halil", "gorev.cam.halil1"], ["halil", "gorev.cam.halil2"]] }
+    ]
+  },
+  "tasinHafizasi": {
+    "ad": "gorev.tas.ad", "ozet": "gorev.tas.ozet", "bolum": 2, "veren": "berivan", "odul": 5000,
+    "giris": [["berivan", "gorev.tas.berivan1"], ["berivan", "gorev.tas.berivan2"]],
+    "adimlar": [
+      { "tur": "foto", "hedef": "gorev.tas.adim1", "sure": 660, "konular": ["medrese", "uluCami", "kale", "tarihiKopru"] },
+      { "tur": "konus", "kisi": "berivan", "hedef": "gorev.tas.adim2", "konusma": [["berivan", "gorev.tas.berivan3"], ["berivan", "gorev.tas.berivan4"]] }
+    ]
+  },
+  "kayipTakim": {
+    "ad": "gorev.takim.ad", "ozet": "gorev.takim.ozet", "bolum": 2, "veren": "halil", "odul": 6000,
+    "giris": [["halil", "gorev.takim.halil1"], ["halil", "gorev.takim.halil2"], ["halil", "gorev.takim.halil3"]],
+    "adimlar": [
+      { "tur": "git", "hedef": "gorev.takim.adim1", "yer": [-33, -190], "r": 26, "nasil": "arac", "sure": 150 },
+      { "tur": "takip", "hedef": "gorev.takim.adim2", "takip": { "tur": "pikap", "renk": "#6b5d49", "bas": [-25, -171], "son": [62, 560] } },
+      { "tur": "it", "hedef": "gorev.takim.adim3", "sure": 180, "noktalar": [[62, 562], [66.5, 558.5]] },
+      { "tur": "topla", "hedef": "gorev.takim.adim4", "nesne": "sandik", "noktalar": [[73.5, 560]] },
+      { "tur": "konus", "kisi": "halil", "hedef": "gorev.takim.adim5", "sure": 240, "konusma": [["halil", "gorev.takim.halil4"], ["halil", "gorev.takim.halil5"]] }
+    ]
+  },
+  "yanlisAnlama": {
+    "ad": "gorev.fatura.ad", "ozet": "gorev.fatura.ozet", "bolum": 3, "veren": "musa", "odul": 6500,
+    "giris": [["musa", "gorev.fatura.musa1"], ["musa", "gorev.fatura.musa2"]],
+    "adimlar": [
+      { "tur": "arac", "hedef": "gorev.fatura.adim1" },
+      { "tur": "kac", "hedef": "gorev.fatura.adim2", "kademe": 2 },
+      { "tur": "konus", "kisi": "halil", "hedef": "gorev.fatura.adim3", "konusma": [["halil", "gorev.fatura.halil1"]] },
+      { "tur": "konus", "kisi": "nazif", "hedef": "gorev.fatura.adim4", "sure": 200, "konusma": [["nazif", "gorev.fatura.nazif1"], ["nazif", "gorev.fatura.nazif2"], ["nazif", "gorev.fatura.nazif3"]] }
+    ]
+  },
+  "dugunKonvoyu": {
+    "ad": "gorev.dugun.ad", "ozet": "gorev.dugun.ozet", "bolum": 3, "veren": "hacer", "odul": 7500,
+    "giris": [["hacer", "gorev.dugun.hacer1"], ["hacer", "gorev.dugun.hacer2"]],
+    "adimlar": [
+      { "tur": "arac", "hedef": "gorev.dugun.adim1", "odunc": { "tur": "suv", "renk": "#f2efe6", "yer": [-380, -128] }, "kasa": "cicek" },
+      { "tur": "yolcu", "hedef": "gorev.dugun.adim2", "yer": [-342, -60], "al": 2, "gelin": true, "sure": 120, "kasa": "cicek", "konvoy": 2 },
+      { "tur": "git", "hedef": "gorev.dugun.adim3", "yer": [221, -152], "r": 11, "nasil": "arac", "sure": 230, "yuk": 60, "kasa": "cicek", "konvoy": 2 },
+      { "tur": "yolcu", "hedef": "gorev.dugun.adim4", "yer": [94, 226], "indir": 2, "gelin": true, "sure": 170, "yuk": 60, "kasa": "cicek", "konvoy": 2 }
+    ]
+  },
+  "buyukAcilis": {
+    "ad": "gorev.acilis.ad", "ozet": "gorev.acilis.ozet", "bolum": 3, "veren": "halil", "odul": 15000, "odulArac": "spor",
+    "giris": [["halil", "gorev.acilis.halil1"], ["halil", "gorev.acilis.halil2"], ["halil", "gorev.acilis.halil3"]],
+    "adimlar": [
+      { "tur": "arac", "hedef": "gorev.acilis.adim1", "odunc": { "tur": "spor", "renk": "#b8862f", "yer": [-1, -34] } },
+      { "tur": "konus", "kisi": "nazif", "hedef": "gorev.acilis.adim2", "konusma": [["nazif", "gorev.acilis.nazif1"], ["nazif", "gorev.acilis.nazif2"]] },
+      { "tur": "yaris", "hedef": "gorev.acilis.adim3", "yaris": "kopruler", "sira": 2 },
+      { "tur": "konus", "kisi": "halil", "hedef": "gorev.acilis.adim4", "toplan": true, "konusma": [["nazif", "gorev.acilis.nazif3"], ["berivan", "gorev.acilis.berivan1"], ["musa", "gorev.acilis.musa1"], ["halil", "gorev.acilis.halil4"], ["halil", "gorev.acilis.halil5"]] }
+    ]
+  },
+  "borcSenedi": {
+    "ad": "gorev.senet.ad", "ozet": "gorev.senet.ozet", "bolum": 4, "kol": "tefeci", "veren": "halil", "odul": 3000, "odulSilah": "tabanca",
+    "giris": [["halil", "gorev.senet.halil1"], ["halil", "gorev.senet.halil2"], ["halil", "gorev.senet.halil3"]],
+    "adimlar": [
+      { "tur": "konus", "kisi": "cabbar", "hedef": "gorev.senet.adim1", "kisiYeri": [18.3, -103.9, 2.6], "konusma": [["cabbar", "gorev.senet.cabbar1"], ["cabbar", "gorev.senet.cabbar2"], ["cabbar", "gorev.senet.cabbar3"]] },
+      { "tur": "it", "hedef": "gorev.senet.adim2", "sure": 180, "noktalar": [[17, -106], [20.3, -102.6], [21.5, -105.4]] },
+      { "tur": "konus", "kisi": "halil", "hedef": "gorev.senet.adim3", "sure": 90, "konusma": [["halil", "gorev.senet.halil4"], ["halil", "gorev.senet.halil5"]] }
+    ]
+  },
+  "haracCantalari": {
+    "ad": "gorev.harac.ad", "ozet": "gorev.harac.ozet", "bolum": 4, "kol": "tefeci", "veren": "zelal", "odul": 6000,
+    "giris": [["zelal", "gorev.harac.zelal1"], ["zelal", "gorev.harac.zelal2"], ["zelal", "gorev.harac.zelal3"]],
+    "adimlar": [
+      { "tur": "arac", "hedef": "gorev.harac.adim1" },
+      { "tur": "catisma", "hedef": "gorev.harac.adim2", "yer": [70, 556], "r": 13, "dalgalar": [3, 3], "silah": "tabanca", "mermi": 60 },
+      { "tur": "topla", "hedef": "gorev.harac.adim3", "nesne": "canta", "noktalar": [[73.5, 560], [64, 548], [74, 538.9]] },
+      { "tur": "konus", "kisi": "zelal", "hedef": "gorev.harac.adim4", "sure": 260, "konusma": [["zelal", "gorev.harac.zelal4"], ["zelal", "gorev.harac.zelal5"]] }
+    ]
+  },
+  "kesilenYol": {
+    "ad": "gorev.baskin.ad", "ozet": "gorev.baskin.ozet", "bolum": 4, "kol": "tefeci", "veren": "musa", "odul": 9000, "odulSilah": "pompali",
+    "giris": [["musa", "gorev.baskin.musa1"], ["musa", "gorev.baskin.musa2"], ["musa", "gorev.baskin.musa3"]],
+    "adimlar": [
+      { "tur": "arac", "hedef": "gorev.baskin.adim1" },
+      { "tur": "catisma", "hedef": "gorev.baskin.adim2", "yer": [618, -644.1], "r": 14, "dalgalar": [3, 4], "agir": [0, 1], "siper": [[610, -650], [626, -638]], "silah": "tabanca", "mermi": 72 },
+      { "tur": "kac", "hedef": "gorev.baskin.adim3", "kademe": 3 },
+      { "tur": "konus", "kisi": "musa", "hedef": "gorev.baskin.adim4", "konusma": [["musa", "gorev.baskin.musa4"], ["musa", "gorev.baskin.musa5"]] }
+    ]
+  },
+  "silaninAnahtari": {
+    "ad": "gorev.anahtar.ad", "ozet": "gorev.anahtar.ozet", "bolum": 4, "kol": "tefeci", "veren": "nazif", "odul": 12000, "odulSilah": "seri",
+    "giris": [["nazif", "gorev.anahtar.nazif1"], ["nazif", "gorev.anahtar.nazif2"]],
+    "adimlar": [
+      { "tur": "konus", "kisi": "silan", "hedef": "gorev.anahtar.adim1", "kisiYeri": [244.4, -139.8, -0.6], "sure": 260, "konusma": [["silan", "gorev.anahtar.silan1"], ["silan", "gorev.anahtar.silan2"], ["silan", "gorev.anahtar.silan3"]] },
+      { "tur": "catisma", "hedef": "gorev.anahtar.adim2", "yer": [244.4, -139.8], "r": 20, "dalgalar": [2, 3, 3], "agir": [0, 0, 1], "silah": "tabanca", "mermi": 84 },
+      { "tur": "topla", "hedef": "gorev.anahtar.adim3", "sure": 300, "nesne": "kitap", "noktalar": [[-188.1, 285]] },
+      { "tur": "konus", "kisi": "nazif", "hedef": "gorev.anahtar.adim4", "konusma": [["nazif", "gorev.anahtar.nazif3"], ["nazif", "gorev.anahtar.nazif4"]] }
+    ]
+  },
+  "hesapGunu": {
+    "ad": "gorev.hesap.ad", "ozet": "gorev.hesap.ozet", "bolum": 4, "kol": "tefeci", "veren": "halil", "odul": 30000, "odulSilah": "piyade",
+    "giris": [["halil", "gorev.hesap.halil1"], ["halil", "gorev.hesap.halil2"], ["halil", "gorev.hesap.halil3"]],
+    "adimlar": [
+      { "tur": "arac", "hedef": "gorev.hesap.adim1" },
+      { "tur": "catisma", "hedef": "gorev.hesap.adim2", "yer": [-71.6, 514.9], "r": 16, "dalgalar": [4, 4, 5], "agir": [0, 1, 2], "siper": [[-78, 511], [-60, 511]], "silah": "seri", "mermi": 150 },
+      { "tur": "konus", "kisi": "cabbar", "hedef": "gorev.hesap.adim3", "kisiYeri": [-71.6, 514.9, 2.24], "konusma": [["cabbar", "gorev.hesap.cabbar1"], ["cabbar", "gorev.hesap.cabbar2"], ["cabbar", "gorev.hesap.cabbar3"]] },
+      { "tur": "kac", "hedef": "gorev.hesap.adim4", "kademe": 4 },
+      { "tur": "konus", "kisi": "halil", "hedef": "gorev.hesap.adim5", "konusma": [["halil", "gorev.hesap.halil4"], ["halil", "gorev.hesap.halil5"], ["halil", "gorev.hesap.halil6"]] }
+    ]
+  }
+}

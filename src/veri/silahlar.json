@@ -1,0 +1,21 @@
+{
+  "dukkanlar": [[-37.8, -95.8], [67.1, 503.1]],
+  "silahlar": {
+    "tabanca": { "fiyat": 2500, "hasar": 26, "atim": 4.5, "otomatik": false, "sarjor": 12, "doldurma": 1.25, "menzil": 60, "sacilma": 0.8, "sacma": 1, "tepme": 0.9, "yakin": 44, "paket": 36, "paketFiyati": 120, "enCok": 180 },
+    "seri": { "fiyat": 9000, "hasar": 17, "atim": 11, "otomatik": true, "sarjor": 30, "doldurma": 1.6, "menzil": 55, "sacilma": 1.9, "sacma": 1, "tepme": 0.45, "yakin": 44, "paket": 90, "paketFiyati": 220, "enCok": 360 },
+    "pompali": { "fiyat": 12000, "hasar": 13, "atim": 1.15, "otomatik": false, "sarjor": 7, "doldurma": 2.3, "menzil": 28, "sacilma": 3.6, "sacma": 8, "tepme": 2.6, "yakin": 46, "paket": 21, "paketFiyati": 260, "enCok": 84 },
+    "piyade": { "fiyat": 24000, "hasar": 29, "atim": 8.5, "otomatik": true, "sarjor": 30, "doldurma": 2, "menzil": 100, "sacilma": 1, "sacma": 1, "tepme": 0.6, "yakin": 36, "paket": 90, "paketFiyati": 380, "enCok": 360 },
+    "makineli": { "fiyat": 38000, "hasar": 27, "atim": 10.5, "otomatik": true, "sarjor": 80, "doldurma": 3.4, "menzil": 90, "sacilma": 2, "sacma": 1, "tepme": 0.5, "yakin": 42, "paket": 160, "paketFiyati": 620, "enCok": 480 },
+    "keskin": { "fiyat": 46000, "hasar": 120, "atim": 0.85, "otomatik": false, "sarjor": 5, "doldurma": 2.6, "menzil": 190, "sacilma": 0.06, "sacma": 1, "tepme": 3, "yakin": 13, "durbun": true, "paket": 15, "paketFiyati": 480, "enCok": 60 }
+  },
+  "hasimlar": {
+    "cete": { "can": 70, "hasar": 5, "isabet": 0.29, "menzil": 42, "ideal": [8, 17], "seri": [2, 4], "ara": [1.2, 2.4], "atim": 7, "hiz": 4.1 },
+    "agir": { "can": 120, "hasar": 7, "isabet": 0.33, "menzil": 48, "ideal": [9, 20], "seri": [3, 6], "ara": [1, 2], "atim": 8.5, "hiz": 3.8 },
+    "guvenlik": { "can": 90, "hasar": 5, "isabet": 0.3, "menzil": 46, "ideal": [9, 19], "seri": [2, 4], "ara": [1.3, 2.5], "atim": 7.5, "hiz": 4.3 }
+  },
+  "ayniAnda": 3,
+  "kafaCarpani": 2,
+  "araca": { "hasar": 1.3, "oyuncuya": 0.35, "ekipCani": 0.55 },
+  "yasakPayi": 24,
+  "duyulma": 34
+}

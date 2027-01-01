@@ -1,0 +1,11 @@
+{
+  "halil": {"ad": "kisi.halil", "selam": "selam.halil", "model": "erkek", "yer": [-8,-26.2], "yon": 1.45, "ust": "#3f5a4a", "sac": "#b9b2a6", "sapka": "kasket", "sapkaRenk": "#3a3f45", "biyik": "#c8c2b6", "boy": 0.97, "ses": [0.84, 0.94]},
+  "zelal": {"ad": "kisi.zelal", "selam": "selam.zelal", "model": "kadin", "yer": [31.4,-210], "yon": -2.22, "ust": "#8a3b32", "sac": "#241a15", "boy": 1, "ses": [1.06, 1.04]},
+  "seydo": {"ad": "kisi.seydo", "selam": "selam.seydo", "model": "erkek", "yer": [290.3,-249.4], "yon": -1.47, "ust": "#e6e0d2", "sac": "#1d1612", "sapka": "hasir", "sapkaRenk": "#d3b277", "biyik": "#1d1612", "boy": 1.03, "ses": [1.06, 1]},
+  "berivan": {"ad": "kisi.berivan", "selam": "selam.berivan", "model": "kadin", "yer": [-92.2,-35.5], "yon": -2.33, "ust": "#2f6f73", "sac": "#3a2417", "boy": 0.98, "ses": [1, 0.95]},
+  "musa": {"ad": "kisi.musa", "selam": "selam.musa", "model": "erkek", "yer": [-251.3,-55.3], "yon": -1.33, "ust": "#4a6b9a", "alt": "#3a3630", "sac": "#2b221c", "sapka": "kasket", "sapkaRenk": "#6b5a43", "biyik": "#2b221c", "boy": 0.99, "ses": [0.96, 1.08]},
+  "nazif": {"ad": "kisi.nazif", "selam": "selam.nazif", "model": "erkek", "yer": [-20.8,484.6], "yon": 3.08, "ust": "#7a2a24", "alt": "#26282b", "sac": "#7d766c", "biyik": "#8b857b", "boy": 1.04, "ses": [0.74, 0.96]},
+  "hacer": {"ad": "kisi.hacer", "selam": "selam.hacer", "model": "kadin", "yer": [-392,-126], "yon": -1.87, "ust": "#7b5b8c", "sac": "#6f675d", "boy": 0.95, "ses": [0.88, 0.93]},
+  "cabbar": { "ad": "kisi.cabbar", "selam": "selam.cabbar", "model": "erkek", "yer": [18.3, -103.9], "yon": 2.6, "ust": "#23262e", "alt": "#1e2024", "sac": "#1d1815", "biyik": "#1d1815", "boy": 1.05, "ses": [0.7, 0.92], "gizli": true },
+  "silan": { "ad": "kisi.silan", "selam": "selam.silan", "model": "kadin", "yer": [244.4, -139.8], "yon": -0.6, "ust": "#4c5b78", "alt": "#2a2c33", "sac": "#3b2418", "boy": 0.99, "ses": [1.1, 1], "gizli": true }
+}

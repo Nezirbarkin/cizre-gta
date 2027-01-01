@@ -1,0 +1,20 @@
+{
+  "durak": { "zemin": "#1c4f8a", "renk": "#ffffff" },
+  "levhaSehir": { "zemin": "#1f6b3a", "renk": "#ffffff" },
+  "levhaSehirCikis": { "zemin": "#1f6b3a", "renk": "#ffffff" },
+  "levhaDag": { "zemin": "#6b4322", "renk": "#fff4dc" },
+  "levhaSeyir": { "zemin": "#6b4322", "renk": "#fff4dc" },
+  "levhaBanehane": { "zemin": "#6b4322", "renk": "#fff4dc" },
+  "levhaSanayi": { "zemin": "#1c4f8a", "renk": "#ffffff" },
+  "levhaMerkez": { "zemin": "#1c4f8a", "renk": "#ffffff" },
+  "uluCami": { "zemin": "#6b4322", "renk": "#fff4dc" },
+  "medrese": { "zemin": "#6b4322", "renk": "#fff4dc" },
+  "nuh": { "zemin": "#6b4322", "renk": "#fff4dc" },
+  "memuZin": { "zemin": "#6b4322", "renk": "#fff4dc" },
+  "tarihiKopru": { "zemin": "#6b4322", "renk": "#fff4dc" },
+  "sahilCafe": { "zemin": "#6e4533", "renk": "#ffd782" },
+  "surDibiParki": { "zemin": "#6e4533", "renk": "#ffedc3" },
+  "ataturkParki": { "zemin": "#1d1e20", "renk": "#9db7d8" },
+  "bircaBelekParki": { "zemin": "#262b29", "renk": "#fff1cd" },
+  "melayeParki": { "zemin": "#e6e6e0", "renk": "#14214f" }
+}

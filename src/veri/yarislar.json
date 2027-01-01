@@ -1,0 +1,66 @@
+{
+  "carsiTuru": {
+    "ad": "yaris.carsiTuru", "bicim": "tur", "zorluk": 1,
+    "yol": [["cevreCadde", 0, 1008]], "kapali": true, "baslangic": 345, "tur": 2, "kapi": 10,
+    "oduller": [3000, 1500, 750],
+    "rakipler": [
+      { "ad": "Berfin", "renk": "#1f5f8b", "arac": "hatchback", "beceri": 0.96 },
+      { "ad": "Hogir", "renk": "#d8a21b", "arac": "sedan", "beceri": 0.92 },
+      { "ad": "Narin", "renk": "#e4e0d6", "arac": "sedan", "beceri": 0.88 },
+      { "ad": "Baran", "renk": "#2f6a45", "arac": "pikap", "beceri": 0.86 },
+      { "ad": "Zilan", "renk": "#7b3f7d", "arac": "hatchback", "beceri": 0.8 }
+    ]
+  },
+  "dicleKiyisi": {
+    "ad": "yaris.dicleKiyisi", "bicim": "zaman", "zorluk": 1,
+    "yol": [["kuzeyYolu", 170, 308], ["sahilSokak", 222, 0], ["bahceSokak", 102, 0], ["cevreCadde", 936, 620], ["imamHatipCadde", 0, 231], ["nehirCadde", 89, 0], ["parkCadde", 271, 12]],
+    "kapali": false, "baslangic": 12, "bitis": -60, "tur": 1, "kapi": 12,
+    "oduller": [2500, 1200, 500], "hedefler": [78, 88, 102], "rakipler": []
+  },
+  "sanayi": {
+    "ad": "yaris.sanayi", "bicim": "eleme", "zorluk": 2,
+    "yol": [["bulvar", 953, 1094], ["sanayiCadde", 0, 274], ["guneyYolu", 520, 692]],
+    "kapali": true, "baslangic": 36, "tur": 1, "kapi": 6, "elemeIlk": 40, "elemeArasi": 25,
+    "oduller": [4500, 2200, 1000],
+    "rakipler": [
+      { "ad": "Baran", "renk": "#2f6a45", "arac": "pikap", "beceri": 0.98 },
+      { "ad": "Zilan", "renk": "#7b3f7d", "arac": "hatchback", "beceri": 0.97 },
+      { "ad": "Hogir", "renk": "#d8a21b", "arac": "suv", "beceri": 0.94 },
+      { "ad": "Berfin", "renk": "#1f5f8b", "arac": "sedan", "beceri": 0.9 },
+      { "ad": "Narin", "renk": "#e4e0d6", "arac": "sedan", "beceri": 0.82 }
+    ]
+  },
+  "toprakYol": {
+    "ad": "yaris.toprakYol", "bicim": "tur", "zorluk": 2,
+    "yol": [["sehirDisi", 341, 648], ["tarlaYolu", 368, 0]],
+    "kapali": true, "baslangic": 90, "tur": 3, "kapi": 8,
+    "oduller": [5000, 2500, 1200],
+    "rakipler": [
+      { "ad": "Baran", "renk": "#2f6a45", "arac": "pikap", "beceri": 1 },
+      { "ad": "Hogir", "renk": "#d8a21b", "arac": "suv", "beceri": 0.96 },
+      { "ad": "Narin", "renk": "#e4e0d6", "arac": "suv", "beceri": 0.9 },
+      { "ad": "Zilan", "renk": "#7b3f7d", "arac": "motosiklet", "beceri": 0.86 },
+      { "ad": "Berfin", "renk": "#1f5f8b", "arac": "sedan", "beceri": 0.86 }
+    ]
+  },
+  "kopruler": {
+    "ad": "yaris.kopruler", "bicim": "noktadan", "zorluk": 3,
+    "yol": [["bulvar", 210, 0], ["kuzeyYolu", 0, 337], ["sehirDisi", 0, 192], ["banehaneYolu", 0, 660]],
+    "kapali": false, "baslangic": 38, "bitis": -60, "tur": 1, "kapi": 12,
+    "oduller": [7000, 3500, 1600],
+    "rakipler": [
+      { "ad": "Zilan", "renk": "#7b3f7d", "arac": "spor", "beceri": 0.97 },
+      { "ad": "Berfin", "renk": "#1f5f8b", "arac": "spor", "beceri": 0.91 },
+      { "ad": "Baran", "renk": "#2f6a45", "arac": "suv", "beceri": 1 },
+      { "ad": "Hogir", "renk": "#d8a21b", "arac": "hatchback", "beceri": 0.98 },
+      { "ad": "Narin", "renk": "#e4e0d6", "arac": "motosiklet", "beceri": 0.93 }
+    ]
+  },
+  "dagYolu": {
+    "ad": "yaris.dagYolu", "bicim": "drift", "zorluk": 3,
+    "yol": [["dagYolu", 0, 1135]],
+    "kapali": false, "baslangic": 26, "bitis": -60, "tur": 1, "kapi": 12,
+    "sureSiniri": 110,
+    "oduller": [6000, 3000, 1200], "hedefler": [4000, 2000, 800], "rakipler": []
+  }
+}

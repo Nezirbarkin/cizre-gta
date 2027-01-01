@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#1c1712" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231c1712'/%3E%3Cpath d='M16 4 27 16 16 28 5 16Z' fill='%23d9a55b'/%3E%3Cpath d='M16 11 21 16 16 21 11 16Z' fill='%231c1712'/%3E%3C/svg%3E" />
+    <link rel="manifest" href="./oyun.webmanifest" />
+    <link rel="apple-touch-icon" href="./simge-180.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Taş ve Toz" />
+    <title>Taş ve Toz</title>
+    <!-- Oyunun kendisi inene kadar görünen yazı; yavaş internette boş ekran kalmasın diye burada durur. -->
+    <style>
+      body { background: #1c1712; }
+      #ilk { position: fixed; inset: 0; display: grid; place-content: center; gap: 12px; text-align: center; font: 18px system-ui, sans-serif; color: #e9dcc0; }
+      #ilk b { font-size: 34px; } #ilk p { margin: 0; } #ilk button { font: inherit; padding: 12px 24px; border: 0; background: #e9dcc0; color: #1c1712; }
+      #ilk i { width: 180px; height: 4px; margin: 6px auto; background: linear-gradient(90deg, #3b332b 35%, #d9a55b 50%, #3b332b 65%) 0 0 / 300% 100%; animation: ilk 1.4s linear infinite; }
+      @keyframes ilk { from { background-position: 100% 0; } to { background-position: 0 0; } }
+    </style>
+    <script>
+      addEventListener('error', function (e) {
+        var k = document.getElementById('ilk');
+        if (k && e.target && /^(SCRIPT|LINK)$/.test(e.target.tagName)) k.innerHTML = '<b>Taş ve Toz</b><p>Oyun indirilemedi. İnternet bağlantını kontrol et.</p><button onclick="location.reload()">Tekrar dene</button>';
+      }, true);
+    </script>
+  </head>
+  <body class="sahnesiz">
+    <canvas id="sahne"></canvas>
+    <div id="arayuz"></div>
+    <div id="ilk"><b>Taş ve Toz</b><p>Oyun iniyor…</p><i></i></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

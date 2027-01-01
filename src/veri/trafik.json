@@ -1,0 +1,27 @@
+{
+  "ayrim": 0.44,
+  "yollar": {
+    "cevreCadde": 11, "kemerSokak": 7, "araCadde": 7, "bulvar": 13.5, "kuzeyCadde": 11, "kuzeyYolu": 13, "sehirDisi": 17, "dagYolu": 13, "yeniCadde": 10, "surYolu": 8.5, "uluCamiYolu": 8, "guneyYolu": 9.5,
+    "sanayiCadde": 8.5, "sanayiSokak": 7.5, "dereCadde": 8.5, "imamHatipCadde": 10, "parkCadde": 10, "nehirCadde": 9, "surSokak": 7
+  },
+  "donusHizi": 4.6,
+  "yanIvme": 2.3,
+  "hizlanma": 2.2,
+  "fren": 3.2,
+  "sertFren": 8,
+  "bosluk": 2.4,
+  "sureBoslugu": 1.25,
+  "seyreklik": 0.2,
+  "yakin": 42,
+  "uzak": 52,
+  "dogum": [75, 175],
+  "olum": 205,
+  "saatler": [[0, 0.12], [5, 0.12], [7, 0.75], [9, 1], [12, 0.9], [17, 1], [19.5, 0.85], [22, 0.4], [24, 0.12]],
+  "havaCarpani": {"acik": 1, "bulutlu": 1, "yagmurlu": 0.8, "tozlu": 0.7},
+  "turler": {"sedan": 30, "hatchback": 26, "suv": 9, "pikap": 12, "dolmus": 10, "motosiklet": 9, "spor": 1.5, "guvenlik": 2.5},
+  "kirTurleri": {"sedan": 16, "hatchback": 8, "suv": 10, "pikap": 22, "dolmus": 6, "motosiklet": 8, "traktor": 20},
+  "hizSiniri": {"traktor": 7.5, "dolmus": 12, "pikap": 15, "guvenlik": 11},
+  "durakSuresi": 5,
+  "turRenkleri": {"guvenlik": ["e9e7df"], "dolmus": ["eceae2", "e6e0cf", "dfe5e4"], "traktor": ["b5371f", "2f6a45", "24568c"], "motosiklet": ["a8231c", "1d1d1f", "24568c", "c9a227"], "spor": ["a81f1c", "1b4f8f", "d9a521", "1d1d1f"]},
+  "renkler": ["d8d4ca", "e9e6df", "9aa3a8", "2f3a44", "1f4f6b", "6f7d55", "b7a37a", "7c2f24", "3f5f56", "c9b48c", "55585c", "a8662f"]
+}

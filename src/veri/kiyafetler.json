@@ -1,0 +1,72 @@
+{
+  "dukkanlar": [[-48.4,-210.1],[-261.5,-20]],
+  "oyuncuFiyati": 0,
+  "ilkRenk": {"erkek":{"ust":"#7d9ab9","alt":"#2b2e38","sac":"#3a271b"},"kadin":{"ust":"#5f5344","alt":"#1f1f1e","sac":"#2a1c14"}},
+  "ust": [
+    {"no":"ilk","renk":"","fiyat":0},
+    {"no":"krem","renk":"#d3c6a6","fiyat":300},
+    {"no":"hardal","renk":"#b98a2c","fiyat":350},
+    {"no":"bordo","renk":"#6e2430","fiyat":400},
+    {"no":"zeytin","renk":"#5c6238","fiyat":400},
+    {"no":"turkuaz","renk":"#2c7d80","fiyat":450},
+    {"no":"gece","renk":"#26344f","fiyat":500},
+    {"no":"kiremit","renk":"#a4512f","fiyat":550},
+    {"no":"beyaz","renk":"#eceae4","fiyat":600},
+    {"no":"siyah","renk":"#1c1c1f","fiyat":650},
+    {"no":"mor","renk":"#5b3a6b","fiyat":700},
+    {"no":"kareli","renk":"#8c2b26","fiyat":1200,"desen":"kare","renk2":"#1d1a1c"},
+    {"no":"kareliYesil","renk":"#3f5b3b","fiyat":1200,"desen":"kare","renk2":"#d9cda6"},
+    {"no":"cizgili","renk":"#e6e2d6","fiyat":1100,"desen":"cizgi","renk2":"#27406b"},
+    {"no":"deri","renk":"#17171a","fiyat":3500,"parlak":true},
+    {"no":"deriKahve","renk":"#4a2a18","fiyat":3200,"parlak":true}
+  ],
+  "alt": [
+    {"no":"ilk","renk":"","fiyat":0},
+    {"no":"haki","renk":"#7a6d4a","fiyat":300},
+    {"no":"kot","renk":"#3c5474","fiyat":400},
+    {"no":"gri","renk":"#5b5d60","fiyat":400},
+    {"no":"kahve","renk":"#4d3626","fiyat":450},
+    {"no":"komur","renk":"#1f2022","fiyat":500},
+    {"no":"krem","renk":"#c9bd9c","fiyat":550},
+    {"no":"acikKot","renk":"#7f9dbd","fiyat":600},
+    {"no":"deri","renk":"#151517","fiyat":2800,"parlak":true}
+  ],
+  "bas": [
+    {"no":"yok","renk":"","fiyat":0},
+    {"no":"kasket","renk":"#4b4a46","fiyat":600,"bicim":"kasket"},
+    {"no":"kasketKahve","renk":"#6b4a2f","fiyat":700,"bicim":"kasket"},
+    {"no":"hasir","renk":"#cdae6e","fiyat":800,"bicim":"hasir"},
+    {"no":"bereSiyah","renk":"#1d1d20","fiyat":500,"bicim":"bere"},
+    {"no":"bereGri","renk":"#75777b","fiyat":500,"bicim":"bere"},
+    {"no":"bereKirmizi","renk":"#a32a25","fiyat":550,"bicim":"bere"},
+    {"no":"bereHardal","renk":"#b98a2c","fiyat":550,"bicim":"bere"},
+    {"no":"sporSiyah","renk":"#1f2226","fiyat":650,"bicim":"spor"},
+    {"no":"sporMavi","renk":"#24508c","fiyat":650,"bicim":"spor"},
+    {"no":"sporBeyaz","renk":"#e8e5dc","fiyat":650,"bicim":"spor"}
+  ],
+  "goz": [
+    {"no":"yok","renk":"","fiyat":0},
+    {"no":"gunes","renk":"#15161a","fiyat":900,"bicim":"kose","renk2":"#0c0e12"},
+    {"no":"pilot","renk":"#c9a24a","fiyat":1600,"bicim":"damla","renk2":"#3a3320"},
+    {"no":"yuvarlak","renk":"#2a2a2c","fiyat":1100,"bicim":"yuvarlak","renk2":"#5a2f16"},
+    {"no":"okuma","renk":"#3a2418","fiyat":700,"bicim":"kose","renk2":""},
+    {"no":"spor","renk":"#1b1d21","fiyat":1900,"bicim":"serit","renk2":"#c2451c"},
+    {"no":"aynali","renk":"#b9bec4","fiyat":2200,"bicim":"damla","renk2":"#4d86b8"}
+  ],
+  "kol": [
+    {"no":"yok","renk":"","fiyat":0},
+    {"no":"dijital","renk":"#1b1c1f","fiyat":800,"bicim":"dijital","renk2":"#9fb59a"},
+    {"no":"deri","renk":"#5a3219","fiyat":1400,"bicim":"kayis","renk2":"#ece4d0"},
+    {"no":"celik","renk":"#b9bec4","fiyat":2800,"bicim":"halka","renk2":"#16324f"},
+    {"no":"siyah","renk":"#1a1b1e","fiyat":4200,"bicim":"halka","renk2":"#101114"},
+    {"no":"altin","renk":"#d4a53a","fiyat":12000,"bicim":"halka","renk2":"#f2ead2"}
+  ],
+  "sac": [
+    {"no":"ilk","renk":"","fiyat":0},
+    {"no":"siyah","renk":"#14110f","fiyat":400},
+    {"no":"kumral","renk":"#6b4a2c","fiyat":500},
+    {"no":"sari","renk":"#8f6d3a","fiyat":700},
+    {"no":"kizil","renk":"#7a3319","fiyat":700},
+    {"no":"kir","renk":"#7f7c75","fiyat":600}
+  ]
+}

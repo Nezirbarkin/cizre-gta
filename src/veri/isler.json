@@ -1,0 +1,8 @@
+{
+  "dolmus": { "ad": "is.dolmus.ad", "ozet": "is.dolmus.ozet", "yer": [-253.4, -63.8], "ucret": 900, "arac": { "tur": "dolmus", "renk": "#e9e4d6" } },
+  "taksi": { "ad": "is.taksi.ad", "ozet": "is.taksi.ozet", "yer": [-43.5, -197.5], "ucret": 1000, "arac": { "tur": "sedan", "renk": "#e8b11c" } },
+  "teslimat": { "ad": "is.teslimat.ad", "ozet": "is.teslimat.ozet", "yer": [2.4, 27.4], "ucret": 700, "arac": { "tur": "motosiklet", "renk": "#a8231c" } },
+  "cekme": { "ad": "is.cekme.ad", "ozet": "is.cekme.ozet", "yer": [10, 579], "ucret": 1300, "arac": { "tur": "pikap", "renk": "#d9a521" } },
+  "kayip": { "ad": "is.kayip.ad", "ozet": "is.kayip.ozet", "yer": [234, -146], "ucret": 800 },
+  "foto": { "ad": "is.foto.ad", "ozet": "is.foto.ozet", "yer": [195, -235], "ucret": 850 }
+}

@@ -1,0 +1,16 @@
+node_modules
+dist
+
+# Yerel ayarlar ve çalışma notları
+.claude/
+.env
+.env.*
+!.env.example
+*.local
+*.log
+/PROGRESS.md
+
+# Dağıtım arşivleri
+/cizre-hosting.zip
+/gta-parcalar/
+/yukleme/
