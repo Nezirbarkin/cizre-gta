@@ -2,7 +2,7 @@ import './stil.css';
 import './acilis.css';
 import emek from '../veri/emek.json';
 import { t, type MetinAnahtari } from '../cekirdek/metin';
-import { HAZIR_ISIM, isimTemizle, YER_ADLARI, type AyarDeposu, type GorevTuru, type KarakterAdi } from '../cekirdek/ayarlar';
+import { HAZIR_ISIM, isimTemizle, KARAKTERLER, YER_ADLARI, type AyarDeposu, type GorevTuru, type KarakterAdi } from '../cekirdek/ayarlar';
 import { renkDuzeniSec } from '../cekirdek/renkler';
 import { HAVALAR, type HavaAdi } from '../cevre/hava';
 import { saatYaz } from '../cevre/zaman';
@@ -324,7 +324,7 @@ export class Arayuz {
     let yuva = Math.max(0, D.yuvalar.findIndex((y) => y.durum === 'bos'));
     p.append(el('h2', '', t('menu.yeni')));
     const isim = el('input'), isimS = el('label', 'satir isim');
-    this.secim(p, 'karakter', 'menu.karakter', [['erkek', t('menu.erkek')], ['kadin', t('menu.kadin')]], this.ayar.deger.karakter, (karakter) => { this.ayar.degistir({ karakter }); isim.placeholder = HAZIR_ISIM[karakter]; this.olay.karakter(karakter); });
+    this.secim(p, 'karakter', 'menu.karakter', KARAKTERLER.map((k) => [k, t(`menu.${k}`)] as const), this.ayar.deger.karakter, (karakter) => { this.ayar.degistir({ karakter }); isim.placeholder = HAZIR_ISIM[karakter]; this.olay.karakter(karakter); });
     this.secim(p, 'yuva', 'menu.yuva', D.yuvalar.map((y, i) => [String(i), t('kayit.yuva', { no: i + 1 }), y.durum === 'dolu' ? paraYaz(y.kayit.para) : t(y.durum === 'bos' ? 'kayit.bos' : 'kayit.bozukKisa')]), String(yuva), (d) => { yuva = Number(d); kur(); });
     this.secim(p, 'yer', 'menu.yer', YER_ADLARI.map((k) => [k, t(`yer.${k}`)]), this.ayar.deger.yer, (yer) => { this.ayar.degistir({ yer }); this.olay.yer(); });
     Object.assign(isim, { type: 'text', maxLength: 14, value: this.ayar.deger.isim, placeholder: HAZIR_ISIM[this.ayar.deger.karakter], autocomplete: 'off', spellcheck: false });

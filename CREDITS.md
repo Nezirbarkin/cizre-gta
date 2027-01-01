@@ -6,7 +6,7 @@ Lisans metinlerinin tamamı: [public/LISANSLAR.txt](public/LISANSLAR.txt)
 | Ad | Yapımcı | Lisans | Kullanım |
 |---|---|---|---|
 | [OpenStreetMap](https://www.openstreetmap.org/copyright) | © OpenStreetMap contributors | ODbL 1.0 | Harita verisi: Cizre'nin caddeleri ve mahalle yolları, Dicle'nin kıyıları, parkların sınırları, yolları ve oyun alanları, köprüler, Birca Belek, Ulu Cami, Kırmızı Medrese ve türbelerin yeri. Ölçek küçültüldü, kimi yerler oyun için değiştirildi. |
-| [Rocketbox Avatar Library](https://github.com/microsoft/Microsoft-Rocketbox) | Copyright (c) 2020 Microsoft | MIT | Erkek ve kadın karakter, yayalar ve piknikçiler; durma, yürüme, koşma ve eğilme animasyonları. GLB'ye çevrildi, kısaltıldı, sıkıştırıldı. |
+| [Rocketbox Avatar Library](https://github.com/microsoft/Microsoft-Rocketbox) | Copyright (c) 2020 Microsoft | MIT | Erkek, kadın ve ceketli karakter, yayalar ve piknikçiler; durma, yürüme, koşma ve eğilme animasyonları. GLB'ye çevrildi, kısaltıldı, sıkıştırıldı. |
 | [Sandstone Blocks 05](https://polyhaven.com/a/sandstone_blocks_05) | Rob Tuytel, Poly Haven | CC0 | Kumtaşı (kapı, pencere kemeri, duvar üstü) |
 | [White Sandstone Bricks](https://polyhaven.com/a/white_sandstone_bricks) | Rob Tuytel, Poly Haven | CC0 | Koyulaştırılarak bazalt duvar yapıldı |
 | [Painted Plaster Wall](https://polyhaven.com/a/painted_plaster_wall) | Amal Kumar, Poly Haven | CC0 | Sıvalı duvarlar. Rengi açıldı. |
@@ -29,6 +29,7 @@ Lisans metinlerinin tamamı: [public/LISANSLAR.txt](public/LISANSLAR.txt)
 - Diğer dokular, gökyüzü, sokak eşyaları, iki karakter ve onların durma/yürüme animasyonları `cizre-hosting.zip` içindeki eski oyundan alındı. Oradaki doku ve gökyüzü dosyaları Poly Haven'ın özgün dosyalarıyla birebir aynı çıktı.
 - Poly Haven yapımcı adları 30 Aralık 2026'da Poly Haven'ın kendi kayıtlarından alındı.
 
+- Ceketli karakter (Rocketbox `Male_Adult_07`, MIT) 2 Ocak 2027'de, onaydan sonra [Microsoft-Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox) deposundan indirildi ve [tools/karakter-ekle.mjs](tools/karakter-ekle.mjs) ile çevrildi. Animasyonları erkek karakterinkilerdir.
 - OpenStreetMap verisi yerel bir kopyadan küçültülerek [src/veri/harita.json](src/veri/harita.json) dosyasına çevrildi ([tools/harita-uret.mjs](tools/harita-uret.mjs)). Parklar aynı yolla [src/veri/parklar.json](src/veri/parklar.json) dosyasına çevrildi. Dosyalarda yalnızca yol, kıyı, köprü ve park çizgileri var; işletme ya da kişi adı yok. Bu iki dosya da ODbL 1.0 lisansıyla paylaşılır.
 - 4., 5., 6., 7. ve 8. aşamada yeni dosya indirilmedi. 8. aşamanın dokuz aracı bu proje için kodla üretildi (`src/arac`, `tools/araclari-pisir.ts`); gerçek bir markanın ya da modelin kopyası değildir. Trafikteki araçlar ve yayalar oyundaki kendi aracımızdan ve iki Rocketbox karakterinden yapıldı.
 

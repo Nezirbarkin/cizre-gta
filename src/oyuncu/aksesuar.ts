@@ -9,7 +9,7 @@ import { aksesuarYap } from '../gorev/kisiler';
  */
 const Y = Math.PI / 2;
 /** Gözlerin yüksekliği, yüzün önü ve göz aralığının yarısı. */
-const YUZ: Record<KarakterAdi, { y: number; z: number; ara: number; yan: number }> = { erkek: { y: 0.058, z: 0.1185, ara: 0.0325, yan: 0.075 }, kadin: { y: 0.045, z: 0.1135, ara: 0.0315, yan: 0.071 } };
+const YUZ: Record<KarakterAdi, { y: number; z: number; ara: number; yan: number }> = { erkek: { y: 0.058, z: 0.1185, ara: 0.0325, yan: 0.075 }, ceketli: { y: 0.058, z: 0.1185, ara: 0.0325, yan: 0.075 }, kadin: { y: 0.045, z: 0.1135, ara: 0.0315, yan: 0.071 } };
 
 const mal = (renk: string, roughness = 0.9, metalness = 0) => new THREE.MeshStandardMaterial({ color: renk, roughness, metalness, side: THREE.DoubleSide });
 function koy(a: THREE.Group, g: THREE.BufferGeometry, m: THREE.Material, x = 0, y = 0, z = 0, rx = 0, ry = 0, rz = 0): THREE.Mesh {

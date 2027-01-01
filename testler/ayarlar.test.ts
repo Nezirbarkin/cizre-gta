@@ -9,6 +9,8 @@ describe('ayarlar', () => {
   });
   it('sınır dışı değeri sınıra çeker, geçerli değeri korur', () => {
     expect(ayarTemizle({ hassasiyet: 99, kalite: 'dusuk', karakter: 'kadin', yer: 'kiyi' })).toMatchObject({ hassasiyet: 3, kalite: 'dusuk', karakter: 'kadin', yer: 'kiyi' });
+    expect(ayarTemizle({ karakter: 'ceketli' }).karakter).toBe('ceketli');
+    expect(ayarTemizle({ karakter: 'bilinmeyen' }).karakter).toBe('erkek');
   });
   it('otomatik kalitenin bulduğu düzey saklanır', () => {
     expect(ayarTemizle({ otoDuzey: 'dusuk' }).otoDuzey).toBe('dusuk');

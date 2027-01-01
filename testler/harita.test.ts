@@ -33,6 +33,13 @@ describe('yerleşim', () => {
     expect(k.yerlesim.esyalar.filter((e) => kati.has(e.tur) && y.some((h) => h.hat.yakin(e.x, e.z, h.yari - 0.05) && !h.hat.yakin(e.x, e.z, h.refuj / 2))).map((e) => `${e.tur} ${e.x.toFixed(0)},${e.z.toFixed(0)}`)).toEqual([]);
   });
 
+  it('yeni oyunda oyuncu ve araç zeminin üstünde başlar', () => {
+    for (const [ad, { oyuncu: o, arac: a }] of Object.entries(YERLER)) {
+      const oyuncuPayi = o.konum.y - zeminY(o.konum.x, o.konum.z), aracPayi = a.konum.y - yolY(a.konum.x, a.konum.z);
+      expect([ad, oyuncuPayi > 0 && oyuncuPayi < 0.2, aracPayi > 0 && aracPayi < 0.1]).toEqual([ad, true, true]);
+    }
+  });
+
   it('başlangıç yerleri açıkta ve doğru zemindedir', () => {
     for (const y of Object.values(YERLER)) {
       expect(yoldaki(y.arac.konum.x, y.arac.konum.z)?.arac).toBe(true);

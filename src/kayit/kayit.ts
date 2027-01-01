@@ -2,7 +2,7 @@ import araclar from '../veri/araclar.json';
 import garaj from '../veri/garaj.json';
 import gorevler from '../veri/gorevler.json';
 import yarislar from '../veri/yarislar.json';
-import { isimTemizle, type KarakterAdi } from '../cekirdek/ayarlar';
+import { isimTemizle, karakterTemizle, type KarakterAdi } from '../cekirdek/ayarlar';
 import aletler from '../veri/aletler.json';
 import { gardiropTemizle, giysiTemizle, type Giysi } from '../garaj/kiyafet';
 import isListesi from '../veri/isler.json';
@@ -103,7 +103,7 @@ export function kayitTemizle(ham: unknown): Kayit | null {
   const I = nesne(h.isler) ?? {}, isler: Kayit['isler'] = {}, gardirop = gardiropTemizle(h.gardirop);
   for (const ad of Object.keys(isListesi) as IsAdi[]) { const y = nesne(I[ad]); if (y) isler[ad] = { yapilan: Math.floor(sayi(y.yapilan, 0, 1e6, 0)), enCok: Math.floor(sayi(y.enCok, 0, 1e6, 0)) }; }
   return {
-    surum: 1, tarih: sayi(h.tarih, 0, 8.6e15, 0), sure: sayi(h.sure, 0, 1e9, 0), karakter: h.karakter === 'kadin' ? 'kadin' : 'erkek',
+    surum: 1, tarih: sayi(h.tarih, 0, 8.6e15, 0), sure: sayi(h.sure, 0, 1e9, 0), karakter: karakterTemizle(h.karakter),
     para: Math.floor(sayi(h.para, 0, EN_COK_PARA, 0)), can: sayi(h.can, 1, 100, 100), enerji: sayi(h.enerji, 0, 100, 100),
     oyuncu, aracta: h.aracta === true && arac.length > 0, araclar: arac, etkinArac: arac.length ? Math.floor(sayi(h.etkinArac, 0, arac.length - 1, 0)) : 0,
     odunc: arac.length ? aracOku(h.odunc, true) : null, aranma: Math.floor(sayi(h.aranma, 0, 5, 0)),

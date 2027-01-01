@@ -46,11 +46,11 @@ export const YERLER: Record<BaslangicYeri, { oyuncu: Yer; arac: Yer }> = (() => 
     if (cevre.yakin(p.x, p.z, 9) && d < en) { const q = hat.nokta(son ? hat.boy - 6 : 6); en = d; uc = { x: q.x, z: q.z, yon: son ? Math.atan2(-p.yx, -p.yz) : Math.atan2(p.yx, p.yz) }; }
   }
   return {
-    mahalle: { oyuncu: { konum: new THREE.Vector3(-0.4, 0.05, 45), yon: Math.PI }, arac: { konum: new THREE.Vector3(1.15, 0.05, 38.4), yon: Math.PI } },
+    mahalle: { oyuncu: { konum: v(-0.4, 45), yon: Math.PI }, arac: { konum: new THREE.Vector3(1.15, yolY(1.15, 38.4) + 0.05, 38.4), yon: Math.PI } },
     carsi: { oyuncu: { konum: v(cx, cz), yon: Math.atan2(c.yx, c.yz) }, arac: yoldaYer(carsi.nokta(0).x, carsi.nokta(0).z, 12) },
     kiyi: { oyuncu: { konum: v(uc.x, uc.z), yon: uc.yon }, arac: yoldaYer(uc.x, uc.z, 9) },
     bulvar: yolKenari('bulvar', -262, -60),
-    uluCami: yolKenari('uluCamiYolu', 88, 226),
+    uluCami: yolKenari('uluCamiYolu', 94.3, 224.7),
     sanayi: yolKenari('sanayiCadde', 12, 560),
     dagYolu: yolKenari('dagYolu', 640, -640),
   };
