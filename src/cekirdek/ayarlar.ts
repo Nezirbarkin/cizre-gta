@@ -4,7 +4,10 @@ import { TUS_VARSAYILAN, tusTemizle, type TusDuzeni } from '../girdi/tuslar';
 export const KALITELER = ['oto', 'dusuk', 'orta', 'yuksek'] as const;
 export type KaliteSecimi = (typeof KALITELER)[number];
 export type KaliteAdi = Exclude<KaliteSecimi, 'oto'>;
-export type KarakterAdi = 'erkek' | 'kadin';
+export const KARAKTERLER = ['erkek', 'kadin', 'ceketli'] as const;
+export type KarakterAdi = (typeof KARAKTERLER)[number];
+/** Kayıttan gelen ad bilinmiyorsa ilk karakter. */
+export const karakterTemizle = (ham: unknown): KarakterAdi => KARAKTERLER.find((k) => k === ham) ?? 'erkek';
 export const YER_ADLARI = ['mahalle', 'carsi', 'kiyi', 'bulvar', 'uluCami', 'sanayi', 'dagYolu'] as const;
 export type BaslangicYeri = (typeof YER_ADLARI)[number];
 /** Oyuncunun seçebildiği görev türleri: ana hikâye, tefeci kolu, yan işler, yarışlar ve alet avı. */
@@ -54,7 +57,7 @@ export interface Ayarlar extends Record<SesKanali, number> {
 }
 
 /** Ad yazılmadıysa kullanılan kurgusal adlar. */
-export const HAZIR_ISIM: Readonly<Record<KarakterAdi, string>> = { erkek: 'Baran', kadin: 'Berfin' };
+export const HAZIR_ISIM: Readonly<Record<KarakterAdi, string>> = { erkek: 'Baran', kadin: 'Berfin', ceketli: 'Azad' };
 /** Yazılan addan satır başı, görünmez ve biçim karakterlerini atar; en çok 14 harf. */
 export const isimTemizle = (d: unknown): string => (typeof d === 'string' ? [...d.replace(/[\p{C}<>{}]/gu, ' ').replace(/\s+/g, ' ').trim()].slice(0, 14).join('').trim() : '');
 
@@ -70,7 +73,7 @@ export function ayarTemizle(ham: unknown): Ayarlar {
     hassasiyet: sayi(h.hassasiyet, 0.2, 3, VARSAYILAN.hassasiyet),
     tersY: typeof h.tersY === 'boolean' ? h.tersY : VARSAYILAN.tersY,
     yaziBoyu: sayi(h.yaziBoyu, 1, 1.5, VARSAYILAN.yaziBoyu),
-    karakter: h.karakter === 'kadin' ? 'kadin' : 'erkek',
+    karakter: karakterTemizle(h.karakter),
     yer: YER_ADLARI.includes(h.yer as BaslangicYeri) ? (h.yer as BaslangicYeri) : VARSAYILAN.yer,
     gorevTuru: GOREV_TURLERI.includes(h.gorevTuru as GorevTuru) ? (h.gorevTuru as GorevTuru) : VARSAYILAN.gorevTuru,
     haritaDonsun: typeof h.haritaDonsun === 'boolean' ? h.haritaDonsun : VARSAYILAN.haritaDonsun,

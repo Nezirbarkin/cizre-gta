@@ -1,7 +1,7 @@
 {
   "dukkanlar": [[-48.4,-210.1],[-261.5,-20]],
   "oyuncuFiyati": 0,
-  "ilkRenk": {"erkek":{"ust":"#7d9ab9","alt":"#2b2e38","sac":"#3a271b"},"kadin":{"ust":"#5f5344","alt":"#1f1f1e","sac":"#2a1c14"}},
+  "ilkRenk": {"erkek":{"ust":"#7d9ab9","alt":"#2b2e38","sac":"#3a271b"},"kadin":{"ust":"#5f5344","alt":"#1f1f1e","sac":"#2a1c14"},"ceketli":{"ust":"#55564f","alt":"#2f4654","sac":"#2b2018"}},
   "ust": [
     {"no":"ilk","renk":"","fiyat":0},
     {"no":"krem","renk":"#d3c6a6","fiyat":300},

@@ -304,7 +304,7 @@ thead th { color: var(--tas-soluk); font-size: .85rem; }
 .k-sira i { display: block; height: 32px; border: 1px solid #0009; }
 .k-sira i.cizim { border-color: #ffffff1f; background: #cfc7b41f; display: grid; place-items: center; }
 .k-sira i.cizim svg { height: 100%; width: 100%; }
-.k-oyuncu { grid-template-columns: 1fr 1fr; }
+.k-oyuncu { grid-template-columns: repeat(3, 1fr); }
 .k-oyuncu b { font-size: 1.1rem; padding: .7rem 0 .2rem; }
 .k-sira i.bos { background: linear-gradient(to top right, #0000 47%, var(--tas-soluk) 47% 53%, #0000 53%); }
 .k-sira small { font-size: .8rem; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }

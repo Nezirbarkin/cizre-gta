@@ -1,5 +1,5 @@
 import veri from '../veri/kiyafetler.json';
-import type { KarakterAdi } from '../cekirdek/ayarlar';
+import { KARAKTERLER, type KarakterAdi } from '../cekirdek/ayarlar';
 
 /** Üst, alt, başlık, gözlük, kol saati ve saç rengi. */
 export const GIYSI_TURLERI = ['ust', 'alt', 'bas', 'goz', 'kol', 'sac'] as const;
@@ -18,8 +18,8 @@ export interface Parca {
 /** Giyim dükkânlarının kapısı. */
 export const DUKKANLAR = veri.dukkanlar as unknown as readonly (readonly [number, number])[];
 export const PARCALAR = Object.fromEntries(GIYSI_TURLERI.map((tur) => [tur, veri[tur]])) as unknown as Readonly<Record<GiysiTuru, readonly Parca[]>>;
-/** Dükkândan alınabilen diğer oyuncunun fiyatı; bir kez alınınca ikisi arasında parasız geçilir. */
-export const OYUNCULAR: readonly KarakterAdi[] = ['erkek', 'kadin'];
+/** Dükkândan alınabilen diğer oyuncunun fiyatı; bir kez alınınca aralarında parasız geçilir. */
+export const OYUNCULAR: readonly KarakterAdi[] = KARAKTERLER;
 export const OYUNCU_FIYATI = veri.oyuncuFiyati;
 export const oyuncuAdi = (k: KarakterAdi): string => `oyuncu:${k}`;
 /** Oyuna başlarken üstünde olanlar; para verilmez. */

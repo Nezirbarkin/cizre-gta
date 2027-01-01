@@ -169,7 +169,7 @@ export class KarakterModeli {
   /** Seçilen kıyafeti gövde dokusuna boyar; saçı boyar; şapka, gözlük ve saati takar. */
   giydir(g: Giysi): void {
     this.tak(g);
-    const no = `${g.ust},${g.alt}`, U = parca('ust', g.ust), A = parca('alt', g.alt), ust = U.renk || null, alt = A.renk || null, erkek = this.ad === 'erkek';
+    const no = `${g.ust},${g.alt}`, U = parca('ust', g.ust), A = parca('alt', g.alt), ust = U.renk || null, alt = A.renk || null, erkek = this.ad === 'erkek', ceketli = this.ad === 'ceketli';
     if (no !== this.giyilen) {
       this.giyilen = no;
       // Gövdenin parçaları aynı malzemeyi kullanır; boyalı hâli de bir kez üretilip paylaşılır.
@@ -187,6 +187,8 @@ export class KarakterModeli {
         m.map = boya(ham.map!, (r, y, b, isik, u, v) => {
           if (tenMi(r, y, b)) return null;
           const yan = u < 0.31 || u > 0.69;
+          // Ceketlide gri ceket ve kot boyanır; kiremit gömlek, kemer ve ayakkabı kendi renginde kalır.
+          if (ceketli) return r - b > 24 || (Math.abs(u - 0.5) < 0.29 && Math.abs(u - 0.5) > (v < 0.23 ? 0.09 : 0.19) && v < 0.3) ? null : yan && v > 0.56 ? alt : desenli(U, u, v);
           if (erkek) return yan && v > 0.53 && isik < 82 ? alt : isik < (v < 0.3 ? 82 : 40) || (v < 0.1 && u > 0.43 && u < 0.57) ? null : desenli(U, u, v);
           return yan && v < 0.485 ? alt : isik < 26 || isik > 150 || v > 0.73 || r - b < 9 ? null : desenli(U, u, v);
         }, 1024);
@@ -201,8 +203,8 @@ export class KarakterModeli {
       this.takilan = no;
       for (const k of [this.sapka, this.gozluk, this.saat]) bosalt(k);
       if (g.bas !== 'yok') this.sapka.add(baslik(parca('bas', g.bas)));
-      // Erkeğin dik saç telleri şapkanın içinden çıkmasın.
-      if (this.ad === 'erkek') for (const { ag, ham } of this.kafa) if (!ham.name.endsWith('head')) ag.visible = g.bas === 'yok';
+      // Erkeklerin dik saç telleri şapkanın içinden çıkmasın.
+      if (this.ad !== 'kadin') for (const { ag, ham } of this.kafa) if (!ham.name.endsWith('head')) ag.visible = g.bas === 'yok';
       if (g.goz !== 'yok') this.gozluk.add(gozluk(parca('goz', g.goz), this.ad));
       if (g.kol !== 'yok') this.saat.add(saat(parca('kol', g.kol)));
     }
